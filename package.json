@@ -1,6 +1,6 @@
 {
   "name": "react-native-utpalcn-webp-converter",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Convert jpg/png to webp",
   "source": "./src/index.tsx",
   "main": "./lib/module/index.js",

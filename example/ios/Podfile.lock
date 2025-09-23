@@ -2413,8 +2413,8 @@ PODS:
     - ReactCodegen
     - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
-    - SDWebImage (~> 5.12)
-    - SDWebImageWebPCoder (~> 0.6)
+    - SDWebImage
+    - SDWebImageWebPCoder
     - SocketRocket
     - Yoga
   - Yoga (0.0.0)
@@ -2732,7 +2732,7 @@ SPEC CHECKSUMS:
   SDWebImage: f29024626962457f3470184232766516dee8dfea
   SDWebImageWebPCoder: e38c0a70396191361d60c092933e22c20d5b1380
   SocketRocket: d4aabe649be1e368d1318fdf28a022d714d65748
-  UtpalcnWebpConverter: e80a21d8ae80fb15cf87f044a6ca7de66a951a07
+  UtpalcnWebpConverter: b38e312df91e8fa2775a8cc3f35613ea5e46e9dc
   Yoga: a3ed390a19db0459bd6839823a6ac6d9c6db198d
 
 PODFILE CHECKSUM: 5dcf321da1c06a72875477c019bb798b752ec24e

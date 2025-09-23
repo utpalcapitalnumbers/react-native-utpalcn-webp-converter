@@ -24,7 +24,7 @@ else
 end
 
 # Add SDWebImage + WebPCoder
-  s.dependency "SDWebImage", "~> 5.12"
-  s.dependency "SDWebImageWebPCoder", "~> 0.6"
+  s.dependency "SDWebImage"
+  s.dependency "SDWebImageWebPCoder"
   
 end
